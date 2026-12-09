@@ -70,7 +70,7 @@
     ftMount.innerHTML = `<footer class="ft">
   <div class="wrap ft-grid">
     <div><h4>Blackout Equipment</h4><ul><li>Pre-owned skid steers, track loaders and front attachments.</li><li>Indianapolis, Indiana</li><li>blackoutequip.com</li></ul></div>
-    <div><h4>Shop</h4><ul><li><a href="#browse" data-go="equipment">Machines</a></li><li><a href="#browse" data-go="equipment" data-start="2">Attachments</a></li><li><a href="#browse" data-go="brand">Brands</a></li><li><a href="product.html">Sample listing</a></li></ul></div>
+    <div><h4>Shop</h4><ul><li><a class="uline" href="machines.html">Machines</a></li><li><a class="uline" href="attachments.html">Attachments</a></li><li><a class="uline" href="wraps.html">Wraps</a></li><li><a class="uline" href="land-work.html">Land Work</a></li><li><a class="uline" href="gallery.html">Gallery</a></li><li><a class="uline" href="contact.html">Contact</a></li></ul></div>
     <div><h4>Contact</h4><ul><li>Louis Samuels</li><li>Phone <span class="smp">To be supplied</span></li><li>Email <span class="smp">To be supplied</span></li></ul></div>
   </div>
   <div class="ft-big" data-rv="wipe"><img src="${window.BLACKOUT_LOGO || ""}" alt=""></div>
