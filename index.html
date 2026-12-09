@@ -333,16 +333,10 @@ input,select,textarea{font-size:16px}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms !important;transition-duration:.01ms !important}[data-rv]{opacity:1 !important;transform:none !important;clip-path:none !important}}
 
 
-/* Mobile-only overrides for Section 02 (Accordion) & Section 04 (Walk the Yard static stack) */
-.mob-acc{display:none}
+/* Mobile-only overrides for Section 02 (non-sticky #plate above #blist) & Section 04 (Walk the Yard static stack) */
 @media (max-width:860px){
-  .bgrid{grid-template-columns:1fr !important;gap:0 !important}
-  .plate{display:none !important}
-  .blist li{flex-wrap:wrap}
-  .blist li.on .mob-acc{display:block;width:100%;margin-top:14px;padding:16px;background:var(--coal);border:1px solid var(--iron)}
-  .mob-acc svg{width:100%;height:140px;display:block;margin-bottom:10px}
-  .mob-acc p{color:var(--dust);font-size:14px;line-height:1.5;margin-bottom:10px}
-  .mob-acc a{color:var(--signal);font-weight:700;font-size:14px;display:inline-block}
+  .bgrid{grid-template-columns:1fr !important;gap:14px !important}
+  .plate{position:relative !important;top:auto !important;order:-1 !important}
 
   .yard{height:auto !important;min-height:0 !important}
   .yard-pin{position:relative !important;top:auto !important;height:auto !important;min-height:0 !important;display:flex;flex-direction:column}
@@ -351,7 +345,6 @@ input,select,textarea{font-size:16px}
   .yard-stops{position:relative !important;inset:auto !important;display:grid !important;gap:14px !important;padding:12px var(--pad) 28px !important}
   .yard-stop{position:relative !important;inset:auto !important;opacity:1 !important;transform:none !important;visibility:visible !important;padding:16px !important;background:var(--coal) !important;border:1px solid var(--iron) !important}
 }
-
 </style>
 </head>
 <body>
@@ -642,32 +635,17 @@ BO.tick();
 </script>
 
 <script>
-/* Mobile-only accordion for Section 02 (#blist) — desktop untouched */
+/* Mobile-only: keep #blist clicks updating #plate in place instead of jumping to #lot */
 (function(){
   const blist = document.getElementById("blist");
   if(!blist) return;
-  function syncMobAcc(){
+  blist.addEventListener("click", function(e){
     if(window.innerWidth > 860) return;
-    blist.querySelectorAll("li").forEach((li) => {
-      if(li.querySelector(".mob-acc")) return;
-      const acc = document.createElement("div");
-      acc.className = "mob-acc";
-      li.appendChild(acc);
-    });
-    const active = blist.querySelector("li.on");
-    if(active){
-      const acc = active.querySelector(".mob-acc");
-      const plSvg = document.getElementById("plSvg");
-      const plTxt = document.getElementById("plTxt");
-      const plLnk = document.getElementById("plLnk");
-      if(acc && plSvg && plTxt && plLnk){
-        acc.innerHTML = plSvg.innerHTML + "<p>" + plTxt.textContent + "</p><a href='" + (plLnk.getAttribute("href") || "#lot") + "'>" + plLnk.textContent + " →</a>";
-      }
+    const a = e.target.closest("a");
+    if(a){
+      e.preventDefault();
     }
-  }
-  blist.addEventListener("click", () => setTimeout(syncMobAcc, 20));
-  window.addEventListener("resize", syncMobAcc);
-  setTimeout(syncMobAcc, 120);
+  });
 })();
 </script>
 
