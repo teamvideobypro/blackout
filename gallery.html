@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gallery — Blackout Equipment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="crumb mono"><a href="index.html">Home</a><span>/</span><span>Gallery</span></div>
+      <h1 class="wide">Yard &amp; equipment gallery</h1>
+      <p class="page-hero-lead">Approved V1 equipment and yard photography. Click any photo to view it full-size.</p>
+    </section>
+
+    <section class="sec">
+      <div class="gal-grid" id="galGrid">
+        <button class="gal-item" type="button" data-lb="heroImg" data-cap="Blackout Equipment — Yard Hero">
+          <img data-img="heroImg" alt="Blackout Equipment yard hero">
+          <div class="gal-cap"><span class="mono">Yard Hero</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="bobcat" data-cap="Bobcat T870 — Compact Track Loader">
+          <img data-img="bobcat" alt="Bobcat T870">
+          <div class="gal-cap"><span class="mono">Bobcat T870</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="cat299" data-cap="CAT 299D3 XE — Compact Track Loader">
+          <img data-img="cat299" alt="CAT 299D3 XE">
+          <div class="gal-cap"><span class="mono">CAT 299D3 XE</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="kubota" data-cap="Kubota SVL97-2 — Compact Track Loader">
+          <img data-img="kubota" alt="Kubota SVL97-2">
+          <div class="gal-cap"><span class="mono">Kubota SVL97-2</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="nh" data-cap="New Holland L328 — Skid Steer">
+          <img data-img="nh" alt="New Holland L328">
+          <div class="gal-cap"><span class="mono">New Holland L328</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="grapple" data-cap="Root Grapple Attachment">
+          <img data-img="grapple" alt="Root Grapple">
+          <div class="gal-cap"><span class="mono">Root Grapple</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="cutter" data-cap="Brush Cutter Attachment">
+          <img data-img="cutter" alt="Brush Cutter">
+          <div class="gal-cap"><span class="mono">Brush Cutter</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="tiller" data-cap="Rotary Tiller Attachment">
+          <img data-img="tiller" alt="Rotary Tiller">
+          <div class="gal-cap"><span class="mono">Rotary Tiller</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+        <button class="gal-item" type="button" data-lb="yard" data-cap="Blackout Equipment Yard">
+          <img data-img="yard" alt="Blackout Equipment yard">
+          <div class="gal-cap"><span class="mono">Yard</span><span class="mono" style="color:var(--signal)">View</span></div>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbCap">
+    <div class="lb-box">
+      <div class="lb-head">
+        <span class="mono" id="lbCap">Photo</span>
+        <button class="dlg-x" id="lbClose" type="button" aria-label="Close lightbox">✕</button>
+      </div>
+      <img class="lb-img" id="lbImg" alt="">
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+  <div id="site-quote"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    const lb = document.getElementById("lb");
+    const lbImg = document.getElementById("lbImg");
+    const lbCap = document.getElementById("lbCap");
+    document.querySelectorAll("[data-lb]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const key = btn.getAttribute("data-lb");
+        lbImg.src = (window.IMGS && window.IMGS[key]) || "";
+        lbCap.textContent = btn.getAttribute("data-cap") || "";
+        lb.classList.add("on");
+      });
+    });
+    document.getElementById("lbClose").addEventListener("click", () => lb.classList.remove("on"));
+    lb.addEventListener("click", (e) => {
+      if (e.target === lb) lb.classList.remove("on");
+    });
+  </script>
+</body>
+</html>

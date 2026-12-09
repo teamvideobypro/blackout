@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Blackout Equipment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="crumb mono"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+      <h1 class="wide">Talk to the yard</h1>
+      <p class="page-hero-lead">Questions on a machine, attachment compatibility, equipment wraps, or land work? Send a message below.</p>
+    </section>
+
+    <section class="sec">
+      <div class="contact-grid">
+        <div class="contact-panel" data-rv>
+          <p class="mono" style="color:var(--signal)">Yard Details</p>
+          <h2 class="wide" style="font-size:clamp(24px,3vw,36px);margin-top:6px">Blackout Equipment</h2>
+          <div class="contact-rows">
+            <div class="contact-row">
+              <div class="mono">Phone</div>
+              <p><span class="smp">To be supplied</span></p>
+            </div>
+            <div class="contact-row">
+              <div class="mono">Email</div>
+              <p><span class="smp">To be supplied</span></p>
+            </div>
+            <div class="contact-row">
+              <div class="mono">Yard Location</div>
+              <p><span class="smp">To be supplied</span></p>
+            </div>
+            <div class="contact-row">
+              <div class="mono">Hours</div>
+              <p><span class="smp">To be supplied</span></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-panel" data-rv>
+          <p class="mono" style="color:var(--signal)">Enquiry Form</p>
+          <h2 class="wide" style="font-size:clamp(24px,3vw,36px);margin-top:6px;margin-bottom:18px">Send a message</h2>
+          <form id="cForm" novalidate>
+            <div class="fld">
+              <label class="mono" for="cName">Name</label>
+              <input id="cName" name="name" type="text" required placeholder="Your full name">
+            </div>
+            <div class="fld">
+              <label class="mono" for="cContact">Phone or Email</label>
+              <input id="cContact" name="contact" type="text" required placeholder="Best number or email">
+            </div>
+            <div class="fld">
+              <label class="mono" for="cTopic">Topic</label>
+              <select id="cTopic" name="topic">
+                <option value="Machines">Machines</option>
+                <option value="Attachments">Attachments</option>
+                <option value="Wraps">Wraps</option>
+                <option value="Land Work">Land Work</option>
+                <option value="General">General Enquiry</option>
+              </select>
+            </div>
+            <div class="fld">
+              <label class="mono" for="cMsg">Message</label>
+              <textarea id="cMsg" name="message" rows="4" required placeholder="Tell us what you are looking for"></textarea>
+            </div>
+            <button class="btn btn-sig" type="submit" style="width:100%"><span>Submit Enquiry</span><span class="ar"></span></button>
+            <p class="mono" id="cStatus" style="margin-top:12px;color:var(--dust)"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-quote"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.getElementById("cForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("cName").value.trim();
+      const contact = document.getElementById("cContact").value.trim();
+      const msg = document.getElementById("cMsg").value.trim();
+      const status = document.getElementById("cStatus");
+      if (!name || !contact || !msg) {
+        status.style.color = "var(--signal)";
+        status.textContent = "Please complete your name, phone or email, and message.";
+        return;
+      }
+      status.style.color = "var(--bone)";
+      status.textContent = "Enquiry validated (static V1 preview — connect WordPress form handler on deployment).";
+    });
+  </script>
+</body>
+</html>

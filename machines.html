@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Machines — Blackout Equipment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="crumb mono"><a href="index.html">Home</a><span>/</span><span>Machines</span></div>
+      <h1 class="wide">Machines in the yard</h1>
+      <p class="page-hero-lead">Used compact track loaders and skid steers inspected and ready for work. Click any machine for full listing details or add it directly to your quote list.</p>
+    </section>
+
+    <section class="sec">
+      <div class="filter-bar" role="group" aria-label="Machine categories">
+        <button class="filter-btn is-on" type="button" data-filter="all">All Machines</button>
+        <button class="filter-btn" type="button" data-filter="ctl">Compact Track Loaders</button>
+        <button class="filter-btn" type="button" data-filter="skid">Skid Steers</button>
+      </div>
+
+      <div class="inv-grid" id="machineGrid">
+        <article class="inv-card" data-cat="ctl" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Track Loader</span>
+            <img data-img="bobcat" alt="Bobcat T870 compact track loader">
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Bobcat T870</h2>
+            <p class="inv-desc">High-flow compact track loader. Sample listing available with full spec sheet and inspection notes.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Category</span><span>Compact Track Loader</span></div>
+              <div class="inv-spec"><span>Pricing</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <a class="btn btn-line" href="product.html"><span>View Listing</span><span class="ar"></span></a>
+              <button class="btn btn-sig" type="button" data-add-quote="Bobcat T870" data-quote-cat="Machine — Track Loader"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="ctl" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Track Loader</span>
+            <img data-img="cat299" alt="CAT 299D3 XE compact track loader">
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">CAT 299D3 XE</h2>
+            <p class="inv-desc">Heavy-duty compact track loader built for high-flow attachments and demanding site work.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Category</span><span>Compact Track Loader</span></div>
+              <div class="inv-spec"><span>Hours / Price</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="CAT 299D3 XE" data-quote-cat="Machine — Track Loader"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="ctl" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Track Loader</span>
+            <img data-img="kubota" alt="Kubota SVL97-2 compact track loader">
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Kubota SVL97-2</h2>
+            <p class="inv-desc">Compact track loader suited for grading, clearing, and everyday material handling.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Category</span><span>Compact Track Loader</span></div>
+              <div class="inv-spec"><span>Hours / Price</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="Kubota SVL97-2" data-quote-cat="Machine — Track Loader"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="skid" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Skid Steer</span>
+            <img data-img="nh" alt="New Holland L328 skid steer">
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">New Holland L328</h2>
+            <p class="inv-desc">Wheeled skid steer loader for hard-surface yards, loading, and versatile attachment work.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Category</span><span>Skid Steer</span></div>
+              <div class="inv-spec"><span>Hours / Price</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="New Holland L328" data-quote-cat="Machine — Skid Steer"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec sec-coal">
+      <div class="sh" data-rv>
+        <div>
+          <p class="mono" style="color:var(--signal)">How It Works</p>
+          <h2 class="wide" style="font-size:clamp(28px,4vw,48px);margin-top:8px">From the yard to your jobsite</h2>
+        </div>
+      </div>
+      <div class="info-grid" style="margin-top:28px">
+        <article class="info-card" data-rv>
+          <span class="mono" style="color:var(--signal)">01 / Inspect</span>
+          <h3 class="wide">Walk the Yard</h3>
+          <p>Review machine condition, hours, and attachments in person or request a walk-around video before committing.</p>
+        </article>
+        <article class="info-card" data-rv>
+          <span class="mono" style="color:var(--signal)">02 / Pair</span>
+          <h3 class="wide">Match Attachments</h3>
+          <p>Bundle grapples, brush cutters, buckets, or forks with your loader so it arrives ready to work.</p>
+        </article>
+        <article class="info-card" data-rv>
+          <span class="mono" style="color:var(--signal)">03 / Deliver</span>
+          <h3 class="wide">Pickup or Freight</h3>
+          <p>Load out from Indianapolis or coordinate regional delivery. <span class="smp">Rates to be supplied</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sh" data-rv>
+        <div>
+          <p class="mono" style="color:var(--signal)">Need a specific machine?</p>
+          <h2 class="wide" style="font-size:clamp(28px,4vw,48px);margin-top:8px">Ask what is arriving next</h2>
+        </div>
+        <a class="btn btn-line" href="contact.html"><span>Contact the Yard</span><span class="ar"></span></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-quote"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.querySelectorAll("[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-filter]").forEach((b) => b.classList.remove("is-on"));
+        btn.classList.add("is-on");
+        const f = btn.getAttribute("data-filter");
+        document.querySelectorAll("#machineGrid .inv-card").forEach((card) => {
+          card.style.display = f === "all" || card.getAttribute("data-cat") === f ? "" : "none";
+        });
+      });
+    });
+  </script>
+</body>
+</html>

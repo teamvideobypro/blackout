@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Attachments — Blackout Equipment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="crumb mono"><a href="index.html">Home</a><span>/</span><span>Attachments</span></div>
+      <h1 class="wide">Work-ready attachments</h1>
+      <p class="page-hero-lead">Grapples, brush cutters, tillers, buckets, forks, and augers. Add any attachment to your quote list to confirm machine compatibility and availability.</p>
+    </section>
+
+    <section class="sec">
+      <div class="filter-bar" role="group" aria-label="Attachment categories">
+        <button class="filter-btn is-on" type="button" data-filter="all">All Attachments</button>
+        <button class="filter-btn" type="button" data-filter="clearing">Clearing &amp; Brush</button>
+        <button class="filter-btn" type="button" data-filter="ground">Ground &amp; Trench</button>
+        <button class="filter-btn" type="button" data-filter="handling">Material Handling</button>
+      </div>
+
+      <div class="inv-grid" id="attGrid">
+        <article class="inv-card" data-cat="clearing" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Clearing</span>
+            <img data-img="grapple" alt="Root grapple attachment">
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Root Grapple</h2>
+            <p class="inv-desc">Heavy-duty root and brush grapple for clearing, log handling, and debris cleanup.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Compatibility</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="Root Grapple" data-quote-cat="Attachment — Clearing"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="clearing" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Clearing</span>
+            <img data-img="cutter" alt="Brush cutter attachment">
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Brush Cutter</h2>
+            <p class="inv-desc">Rotary brush cutter attachment for overgrown lots, fence lines, and heavy vegetation.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Compatibility</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="Brush Cutter" data-quote-cat="Attachment — Clearing"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="ground" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Ground Prep</span>
+            <img data-img="tiller" alt="Rotary tiller attachment">
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Rotary Tiller</h2>
+            <p class="inv-desc">Soil conditioning and seedbed preparation attachment for skid steers and track loaders.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Compatibility</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="Rotary Tiller" data-quote-cat="Attachment — Ground Prep"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="handling" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Handling</span>
+            <div class="inv-svg" data-svg="bucket" aria-hidden="true"></div>
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Buckets</h2>
+            <p class="inv-desc">General-purpose and heavy-duty loader buckets. Photo pending client asset.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Compatibility</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="Loader Bucket" data-quote-cat="Attachment — Handling"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="handling" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Handling</span>
+            <div class="inv-svg" data-svg="forks" aria-hidden="true"></div>
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Pallet Forks</h2>
+            <p class="inv-desc">Quick-attach pallet fork frames for yard and jobsite material handling. Photo pending client asset.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Compatibility</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="Pallet Forks" data-quote-cat="Attachment — Handling"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="inv-card" data-cat="ground" data-rv>
+          <div class="inv-media">
+            <span class="inv-tag">Ground Prep</span>
+            <div class="inv-svg" data-svg="auger" aria-hidden="true"></div>
+          </div>
+          <div class="inv-body">
+            <h2 class="wide inv-title">Auger Drive</h2>
+            <p class="inv-desc">Hydraulic auger drive and bits for fencing, footings, and planting. Photo pending client asset.</p>
+            <div class="inv-specs">
+              <div class="inv-spec"><span>Compatibility</span><span class="smp">To be supplied</span></div>
+            </div>
+            <div class="inv-actions">
+              <button class="btn btn-sig" type="button" data-add-quote="Auger Drive" data-quote-cat="Attachment — Ground Prep"><span>+ Quote</span><span class="ar"></span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    <section class="sec sec-coal">
+      <div class="sh" data-rv>
+        <div>
+          <p class="mono" style="color:var(--signal)">Fitment &amp; Hydraulics</p>
+          <h2 class="wide" style="font-size:clamp(28px,4vw,48px);margin-top:8px">Confirm compatibility before you buy</h2>
+        </div>
+        <a class="btn btn-line" href="contact.html"><span>Ask About Fitment</span><span class="ar"></span></a>
+      </div>
+      <div class="info-grid" style="margin-top:28px">
+        <article class="info-card" data-rv>
+          <span class="mono" style="color:var(--signal)">01 / Mount</span>
+          <h3 class="wide">Quick-Attach Plate</h3>
+          <p>Share your loader make and model so we can confirm universal skid-steer quick-attach fitment.</p>
+        </article>
+        <article class="info-card" data-rv>
+          <span class="mono" style="color:var(--signal)">02 / Flow</span>
+          <h3 class="wide">Standard vs. High-Flow</h3>
+          <p>Hydraulic GPM and coupler specs are matched to your machine before load-out. <span class="smp">Specs to be supplied</span></p>
+        </article>
+        <article class="info-card" data-rv>
+          <span class="mono" style="color:var(--signal)">03 / Bundle</span>
+          <h3 class="wide">Machine + Attachment</h3>
+          <p>Buying a loader from the yard? Add any attachment to your quote list for combined pricing.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div id="site-quote"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.querySelectorAll("[data-filter]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("[data-filter]").forEach((b) => b.classList.remove("is-on"));
+        btn.classList.add("is-on");
+        const f = btn.getAttribute("data-filter");
+        document.querySelectorAll("#attGrid .inv-card").forEach((card) => {
+          card.style.display = f === "all" || card.getAttribute("data-cat") === f ? "" : "none";
+        });
+      });
+    });
+  </script>
+</body>
+</html>
