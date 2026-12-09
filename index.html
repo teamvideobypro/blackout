@@ -339,11 +339,11 @@ input,select,textarea{font-size:16px}
   .plate{position:relative !important;top:auto !important;order:-1 !important}
 
   .yard{height:auto !important;min-height:0 !important}
-  .yard-pin{position:relative !important;top:auto !important;height:auto !important;min-height:0 !important;display:flex;flex-direction:column}
-  .yard-h{position:relative !important;inset:auto !important;padding:20px var(--pad) 8px !important}
-  .yard-img{position:relative !important;inset:auto !important;height:210px !important;width:100% !important;object-fit:cover !important;transform:none !important}
-  .yard-caps{position:relative !important;inset:auto !important;display:grid !important;grid-template-columns:1fr !important;gap:12px !important;padding:12px var(--pad) 28px !important;border-top:0 !important}
-  .yard-caps>div{position:relative !important;inset:auto !important;opacity:1 !important;transform:none !important;visibility:visible !important;padding:14px 16px !important;background:var(--coal) !important;border:1px solid var(--iron) !important}
+  .yard-pin{position:relative !important;top:auto !important;height:auto !important;min-height:460px !important;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+  .yard-img{position:absolute !important;inset:0 !important;height:100% !important;width:100% !important;object-fit:cover !important;transform:none !important;opacity:.42 !important}
+  .yard-h{position:relative !important;z-index:2;inset:auto !important;padding:28px var(--pad) 28px !important}
+  .yard-caps{position:relative !important;z-index:2;inset:auto !important;display:grid !important;grid-template-columns:1fr !important;gap:12px !important;padding:12px var(--pad) 28px !important;border-top:0 !important}
+  .yard-caps>div{display:block !important;position:relative !important;inset:auto !important;opacity:1 !important;transform:none !important;visibility:visible !important;padding:14px 16px !important;background:rgba(11,11,10,.78) !important;border:1px solid var(--iron) !important}
 }
 </style>
 </head>
