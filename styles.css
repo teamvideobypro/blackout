@@ -399,7 +399,9 @@ html{overflow-x:clip}
 @media (max-width:860px){
   .wide{overflow-wrap:break-word;word-break:break-word}
   .menu a{font-size:clamp(24px,7.5vw,48px);overflow-wrap:break-word}
+  .page-hero{padding:calc(var(--hdr) + 18px) var(--pad) 24px}
   .page-hero h1{font-size:clamp(24px,7.2vw,44px);max-width:100%;overflow-wrap:break-word}
+  .sec{padding:28px var(--pad)}
   .inv-actions .btn{width:100%;min-height:46px}
   .filter-btn{min-height:44px;display:inline-flex;align-items:center}
   .sh{grid-template-columns:minmax(0,1fr);gap:16px}
