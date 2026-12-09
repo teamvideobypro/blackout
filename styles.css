@@ -53,9 +53,9 @@ button{background:none;border:0;cursor:pointer}
 .menu-open .burger span:first-child{transform:translateY(4px) rotate(45deg)}
 .menu-open .burger span:last-child{transform:translateY(-4px) rotate(-45deg);right:11px}
 
-.menu{position:fixed;inset:0;z-index:59;background:var(--ink);display:flex;flex-direction:column;justify-content:flex-end;padding:calc(var(--hdr) + 20px) var(--pad) 32px;clip-path:inset(0 0 100% 0);transition:clip-path .7s var(--ease-io);visibility:hidden}
+.menu{position:fixed;inset:0;z-index:59;background:var(--ink);display:flex;flex-direction:column;justify-content:flex-start;padding:calc(var(--hdr) + 24px) var(--pad) 32px;clip-path:inset(0 0 100% 0);transition:clip-path .7s var(--ease-io);visibility:hidden}
 .menu-open .menu{clip-path:inset(0 0 0 0);visibility:visible}
-.menu a{font-size:clamp(28px,8.5vw,64px);display:block;padding:6px 0;border-bottom:1px solid var(--iron);transform:translateY(40px);opacity:0;transition:transform .7s var(--ease),opacity .5s}
+.menu a{font-size:clamp(28px,8.5vw,64px);display:block;padding:14px 0;border-bottom:1px solid var(--iron);transform:translateY(40px);opacity:0;transition:transform .7s var(--ease),opacity .5s}
 .menu-open .menu a{transform:none;opacity:1}
 .menu a:nth-child(2){transition-delay:.06s}.menu a:nth-child(3){transition-delay:.12s}.menu a:nth-child(4){transition-delay:.18s}.menu a:nth-child(5){transition-delay:.24s}
 .menu .mono{color:var(--dust);margin-top:24px}
